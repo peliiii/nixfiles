@@ -8,6 +8,7 @@
     ../common/optional/preservation.nix
     ../common/optional/zed.nix
     ../common/optional/oo7.nix
+    ../common/optional/steam.nix
   ];
 
   boot.loader.limine.enable = true;
