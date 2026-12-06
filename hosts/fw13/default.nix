@@ -11,6 +11,7 @@
     ../common/optional/zed.nix
     ../common/optional/oo7.nix
     ../common/optional/steam.nix
+    ../common/optional/super-productivity.nix
   ];
 
   boot.loader.limine.enable = true;
