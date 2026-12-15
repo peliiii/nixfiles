@@ -10,6 +10,11 @@
     preservation.url = "github:nix-community/preservation";
 
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
+
+    hidden = {
+      url = "path:/persist/etc/nixos/hidden.nix";
+      flake = false;
+    };
   };
 
   outputs = inputs: {
@@ -24,6 +29,7 @@
           inputs.nixos-hardware.nixosModules.framework-intel-core-ultra-series3
           ./modules
           ./hosts/fw13
+          "${inputs.hidden}"
         ];
       };
     };

@@ -20,6 +20,19 @@
         "type": "github"
       }
     },
+    "hidden": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797350712,
+        "narHash": "sha256-HiPfvSAUXKU8W9DLyfKtQRZEKvIUPPyLwBaLCe+tmjc=",
+        "path": "/persist/etc/nixos/hidden.nix",
+        "type": "path"
+      },
+      "original": {
+        "path": "/persist/etc/nixos/hidden.nix",
+        "type": "path"
+      }
+    },
     "nixos-hardware": {
       "inputs": {
         "nixpkgs": "nixpkgs"
@@ -96,6 +109,7 @@
     "root": {
       "inputs": {
         "disko": "disko",
+        "hidden": "hidden",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-stable": "nixpkgs-stable",
