@@ -6,6 +6,7 @@
     ../common/optional/disko.nix
     ../common/optional/firefox.nix
     ../common/optional/flatpak.nix
+    ../common/optional/keyd.nix
     ../common/optional/obsidian.nix
     ../common/optional/plymouth.nix
     ../common/optional/preservation.nix
