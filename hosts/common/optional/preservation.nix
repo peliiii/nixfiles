@@ -15,7 +15,9 @@
       { directory = "/tmp"; mode = "1777"; }
     ];
 
-    files = [ ];
+    files = [
+      { file = "/etc/machine-id"; inInitrd = true; how = "symlink"; }
+    ];
 
     users.david = {
       directories = [
