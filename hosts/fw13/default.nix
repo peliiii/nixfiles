@@ -7,6 +7,7 @@
     ../common/optional/firefox.nix
     ../common/optional/flatpak.nix
     ../common/optional/obsidian.nix
+    ../common/optional/plymouth.nix
     ../common/optional/preservation.nix
     ../common/optional/zed.nix
     ../common/optional/oo7.nix
