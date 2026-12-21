@@ -33,6 +33,7 @@
         "Music"
         "Pictures"
         "Projects"
+        "Videos"
         { directory = ".ssh"; mode = "0700"; }
       ];
 
