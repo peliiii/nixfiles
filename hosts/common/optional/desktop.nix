@@ -20,4 +20,15 @@
   };
 
   environment.systemPackages = with pkgs; [ bibata-cursors luciole ];
+
+  services.gvfs.enable = true;
+
+  persist.users.david = {
+    directories = [
+      ".local/share/Trash"
+      ".local/state/luciole"
+      ".local/state/noctalia"
+      ".local/state/wireplumber"
+    ];
+  };
 }

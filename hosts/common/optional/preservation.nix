@@ -3,6 +3,11 @@
 
   preservation.enable = true;
   preservation.preserveAt."/persist" = {
+    commonMountOptions = [
+      "x-gvfs-hide"
+      "x-gvfs-trash"
+    ];
+
     directories = [
       "/var/log"
       "/var/lib/bluetooth"
@@ -22,8 +27,6 @@
     users.david = {
       directories = [
         ".config/dotfiles"
-        ".local/state/noctalia"
-        ".local/state/wireplumber"
         "Desktop"
         "Documents"
         "Downloads"
