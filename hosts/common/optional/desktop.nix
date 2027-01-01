@@ -19,7 +19,14 @@
     pulse.enable = true;
   };
 
-  environment.systemPackages = with pkgs; [ bibata-cursors luciole ];
+  environment.systemPackages = with pkgs; [
+    bibata-cursors
+    (catppuccin-papirus-folders.override {
+      flavor = "macchiato";
+      accent = "lavender";
+    })
+    luciole
+  ];
 
   services.gvfs.enable = true;
 
